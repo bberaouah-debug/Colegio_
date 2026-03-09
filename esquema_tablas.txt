@@ -1,0 +1,36 @@
+TABLA: alumnos
+- id (PK)
+- nombre
+- apellidos
+- curso
+- borrado
+
+TABLA: profesores
+- id (PK)
+- nombre
+- apellidos
+- especialidad
+- borrado
+
+TABLA: aulas
+- id (PK)
+- numero
+- capacidad
+- edificio
+- borrado
+
+TABLA: asignaturas
+- id (PK)
+- nombre
+- descripcion
+- borrado
+
+TABLA: clases
+- id (PK)
+- fecha
+- hora
+- alumno_id (FK alumnos.id)
+- profesor_id (FK profesores.id)
+- aula_id (FK aulas.id)
+- asignatura_id (FK asignaturas.id)
+
